@@ -4,7 +4,7 @@
 
 ### Use other Template
 
-`@use('template-slug.html')`
+    @use('template-slug.html')
 
 ### Sections
 

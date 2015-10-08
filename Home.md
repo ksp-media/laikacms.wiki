@@ -2,4 +2,4 @@ Welcome to the laikacms wiki!
 
 ## CMS - Templates
 
-[[laika template tags|template-tags]]
+[[laika template tags|Template--Tags]]
